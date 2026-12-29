@@ -1,0 +1,20 @@
+appId: com.example.pertemuan13_test
+name: Centang lalu batalkan centang
+---
+- launchApp
+- runFlow:
+    file: subflows/tambah_tugas.yaml
+    env:
+      JUDUL: "Latihan Flutter"
+- tapOn:
+    id: "centang_0"
+- assertVisible:
+    id: "centang_0"
+    checked: true
+- assertVisible: "Belum selesai: 0"
+- tapOn:
+    id: "centang_0"
+- assertVisible:
+    id: "centang_0"
+    checked: false
+- assertVisible: "Belum selesai: 1"

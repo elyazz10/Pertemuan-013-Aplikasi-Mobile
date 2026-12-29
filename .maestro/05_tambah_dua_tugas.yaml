@@ -1,0 +1,15 @@
+appId: com.example.pertemuan13_test
+name: Tambah dua tugas
+---
+- launchApp
+- runFlow:
+    file: subflows/tambah_tugas.yaml
+    env:
+      JUDUL: "Belajar Maestro"
+- runFlow:
+    file: subflows/tambah_tugas.yaml
+    env:
+      JUDUL: "Kerjakan laporan"
+- assertVisible: "Belajar Maestro"
+- assertVisible: "Kerjakan laporan"
+- assertVisible: "Belum selesai: 2"

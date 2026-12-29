@@ -1,0 +1,18 @@
+appId: com.example.pertemuan13_test
+name: Hapus semua tugas
+---
+- launchApp
+- runFlow:
+    file: subflows/tambah_tugas.yaml
+    env:
+      JUDUL: "Tugas pertama"
+- runFlow:
+    file: subflows/tambah_tugas.yaml
+    env:
+      JUDUL: "Tugas kedua"
+- assertVisible: "Belum selesai: 2"
+- tapOn:
+    id: "hapus_semua"
+- assertNotVisible: "Tugas pertama"
+- assertNotVisible: "Tugas kedua"
+- assertVisible: "Belum ada tugas"

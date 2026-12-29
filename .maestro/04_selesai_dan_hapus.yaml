@@ -1,0 +1,22 @@
+appId: com.example.pertemuan13_test
+name: Selesaikan lalu hapus tugas
+---
+- launchApp
+- tapOn:
+    id: "input_judul"
+- inputText: "Kerjakan laporan"
+- tapOn: "Tambah"
+
+# Tandai selesai
+- tapOn:
+    id: "centang_0"
+- assertVisible:
+    id: "centang_0"
+    checked: true
+- assertVisible: "Belum selesai: 0"
+
+# Hapus
+- tapOn:
+    id: "hapus_0"
+- assertNotVisible: "Kerjakan laporan"
+- assertVisible: "Belum ada tugas"

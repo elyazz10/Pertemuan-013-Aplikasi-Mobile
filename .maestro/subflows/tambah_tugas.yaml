@@ -1,0 +1,6 @@
+appId: com.example.pertemuan13_test
+---
+- tapOn:
+    id: "input_judul"
+- inputText: "${JUDUL}"
+- tapOn: "Tambah"

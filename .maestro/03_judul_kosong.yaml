@@ -1,0 +1,7 @@
+appId: com.example.pertemuan13_test
+name: Judul kosong ditolak
+---
+- launchApp
+- tapOn: "Tambah"
+- assertVisible: "Judul wajib diisi"
+- assertVisible: "Belum ada tugas"

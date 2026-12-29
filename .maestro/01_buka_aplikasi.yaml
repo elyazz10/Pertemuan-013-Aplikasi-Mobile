@@ -1,0 +1,6 @@
+appId: com.example.pertemuan13_test
+name: Buka aplikasi
+---
+- launchApp
+- assertVisible: "CatatTugas"
+- assertVisible: "Belum ada tugas"

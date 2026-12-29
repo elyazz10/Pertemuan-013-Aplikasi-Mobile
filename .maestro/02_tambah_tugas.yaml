@@ -1,0 +1,11 @@
+appId: com.example.pertemuan13_test
+name: Tambah tugas
+---
+- launchApp
+- tapOn:
+    id: "input_judul"
+- inputText: "Belajar Maestro"
+- tapOn: "Tambah"
+- assertVisible: "Belajar Maestro"
+- assertVisible: "Belum selesai: 1"
+- assertNotVisible: "Belum ada tugas"
